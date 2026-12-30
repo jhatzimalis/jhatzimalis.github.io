@@ -14,7 +14,7 @@
 
 * **TotalOSINT**  
   Comprehensive open-source intelligence suite and toolkit for SOC, TI, IR, and DFIR teams.  
-  🔗 [Launch TotalOSINT](https://jhatzimalis.github.io/totalosint)
+  🔗 [Launch TotalOSINT](https://jhatzimalis.github.io/TotalOSINT)
 
 * **LazyOSINT** *(Archived)*  
   Previous iteration of the OSINT toolkit. Maintained for archival purposes.  
